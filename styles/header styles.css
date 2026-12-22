@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #FFFFFF;
+    color: #2D1B4E;  
+}
+
+.text-primary {
+    color: #3D1A5C;
+}
+
+/* BUTTON STYLE */
+.btn-primary {
+    color: #000000;
+    background:#FFEB56;
+    font-weight: 700;
+    font-size: 16px;
+    border: 0;
+    padding: 16px 36px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #FFEB56;
+}
+
+/*  HEADER */
+.header {
+    background: #FFFFFF;
+    min-height: 100vh;
+}
+
+/* NAVIGATION   */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 12px 24px;
+    background: #FFFFFF;
+    border-radius: 50px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.nav-logo {
+    height: 32px;          
+    width: auto;
+    display: block;
+    
+}
+.nav-title {
+    font-weight: 800;
+    font-size: 24px;
+    color: #3D1A5C;
+}
+
+/* Menu links */
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+nav li {
+    font-size: 15px;
+    font-weight: 400;
+    color: #313131;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+/*  BANNER / HERO */
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 60px auto 0;
+    gap: 40px;
+}
+
+/* Side images */
+.side-image {
+    width: 280px;
+    height: 320px;
+    background: #DCB0FF; 
+    border-radius: 30px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.side-image img {
+    width: 100%;
+    height: 95%;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.left-image {
+    transform: rotate(-7deg);
+}
+
+.right-image {
+    transform: rotate(7deg);
+}
+
+/* Center text content */
+.banner-content {
+    text-align: center;
+    max-width: 558px;
+    z-index: 2;
+}
+
+
+.banner-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1.15;
+    color: #3D1A5C;
+    margin-bottom: 24px;
+}
+
+.banner-description {
+    color: #313131;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+    max-width: 558px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* BOTTOM HOUSE IMAGE  */
+.bottom-image {
+    margin-top: 40px;
+    margin-bottom: 0;
+    line-height: 0;
+}
+
+.bottom-image img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto; 
+}
